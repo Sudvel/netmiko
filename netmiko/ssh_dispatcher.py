@@ -188,6 +188,7 @@ from netmiko.zpe import ZpeNodegridSSH, ZpeNodegridFileTransfer
 from netmiko.zte import ZteZxrosSSH
 from netmiko.zte import ZteZxrosTelnet
 from netmiko.zyxel import ZyxelSSH
+from netmiko.qtech import QtechSSH
 
 if TYPE_CHECKING:
     from netmiko.base_connection import BaseConnection
@@ -374,6 +375,7 @@ CLASS_MAPPER_BASE = {
     "yamaha": YamahaSSH,
     "zyxel_os": ZyxelSSH,
     "maipu": MaipuSSH,
+    "qtech": QtechSSH,
 }
 
 FILE_TRANSFER_MAP = {

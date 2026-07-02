@@ -31,7 +31,7 @@ class CiscoBaseConnection(BaseConnection):
             check_state=check_state,
             re_flags=re_flags,
         )
-
+ 
     def exit_enable_mode(self, exit_command: str = "disable") -> str:
         """Exits enable (privileged exec) mode."""
         return super().exit_enable_mode(exit_command=exit_command)
